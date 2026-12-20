@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101114"><title>R18CING HQ — Motorsport operations</title>
+<link rel="icon" href="/assets/badge.webp"><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar" id="sidebar">
+<a class="brand" href="#overview" aria-label="R18CING overview"><img src="/assets/wordmark.webp" alt="R18CING"><span>MOTORSPORT HQ</span></a>
+<div class="nav-label">WORKSPACE</div>
+<nav id="nav"></nav>
+<div class="sidebar-bottom"><div class="connection"><span id="connectionDot" class="dot"></span><div><b id="connectionLabel">Connecting</b><small id="connectionSub">Google Sheets</small></div></div><div class="driver"><img src="/assets/badge.webp" alt=""><div><b>Driver 18</b><small>R18CING</small></div></div></div>
+</aside>
+<div class="workspace">
+<header class="topbar"><button class="icon mobile" id="menu" aria-label="Toggle navigation">☰</button><span id="crumb">Workspace / Pit Wall</span><div class="top-actions"><span class="source" id="source">OFFLINE</span><button class="button ghost" id="refresh" aria-label="Refresh sheet data">↻ <span>Refresh</span></button></div></header>
+<main id="main" tabindex="-1"></main>
+</div>
+</div>
+<dialog id="dialog"><div id="dialogContent"></div><button class="button ghost close-dialog" id="closeDialog">Close</button></dialog>
+<div id="toast" role="status"></div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>
